@@ -7,4 +7,6 @@ GVAR(commanderMenu) = nil;
 
 [] call FUNC(init);
 
+[] call FUNC(persist);
+
 ADDON = true;

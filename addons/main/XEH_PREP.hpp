@@ -38,3 +38,4 @@ PREP(syncStock);
 PREP(useDrug);
 PREP(validateEscrow);
 PREP(validateNetworkState);
+PREP(persist);
